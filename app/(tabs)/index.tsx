@@ -5,6 +5,8 @@ import {
   View
 } from 'react-native';
 
+import AsyncStorage from '@react-native-async-storage/async-storage';
+
 export default function HomeScreen() {
 
   const [text, setText] = useState('');
@@ -25,6 +27,11 @@ export default function HomeScreen() {
       ...habits,
       newHabit
     ];
+
+    await AsyncStorage.setItem(
+      'habits',
+      JSON.stringify(updated)
+    );
 
   };
 
