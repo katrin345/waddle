@@ -1,3 +1,5 @@
+import { useState } from 'react';
+
 import {
   Text,
   View
@@ -5,8 +7,11 @@ import {
 
 export default function HomeScreen() {
 
-  return (
+  const [text, setText] = useState('');
 
+  const [habits, setHabits] = useState<any[]>([]);
+
+  return (
     <View style={{
       padding: 20,
       marginTop: 50
