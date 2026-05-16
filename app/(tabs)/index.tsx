@@ -5,11 +5,24 @@ import {
   View
 } from 'react-native';
 
+
 export default function HomeScreen() {
 
   const [text, setText] = useState('');
 
   const [habits, setHabits] = useState<any[]>([]);
+
+  const addHabit = async () => {
+
+    if (text.trim() === '') return;
+
+    const newHabit = {
+      id: Date.now(),
+      title: text,
+      done: false
+    };
+    
+  };
 
   return (
     <View style={{
