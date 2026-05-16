@@ -5,7 +5,6 @@ import {
   View
 } from 'react-native';
 
-
 export default function HomeScreen() {
 
   const [text, setText] = useState('');
@@ -22,6 +21,11 @@ export default function HomeScreen() {
       done: false
     };
     
+    const updated = [
+      ...habits,
+      newHabit
+    ];
+
   };
 
   return (
